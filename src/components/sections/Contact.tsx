@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { GoogleMap } from "@/components/GoogleMap";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { site } from "@/data/site";
 
 export function Contact() {
@@ -82,6 +83,17 @@ export function Contact() {
               <Phone className="mt-1 h-5 w-5 shrink-0 text-primary" />
               <a href={site.telefoonHref} className="font-medium transition-colors hover:text-primary">
                 {site.telefoon}
+              </a>
+            </li>
+            <li className="flex gap-4">
+              <WhatsAppIcon className="mt-1 h-5 w-5 shrink-0 text-primary" />
+              <a
+                href={site.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium transition-colors hover:text-primary"
+              >
+                WhatsApp ons op {site.telefoon}
               </a>
             </li>
             <li className="flex gap-4">
