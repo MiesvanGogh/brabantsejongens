@@ -1,17 +1,13 @@
 // Echte contactgegevens van het bedrijf.
-// Het eerste nummer is het hoofdnummer: dat staat in de balk bovenaan en bij de knoppen.
-export const contactpersonen = [
-  { naam: "Selwin", telefoon: "06 54320184", telefoonHref: "tel:+31654320184" },
-  { naam: "Gijs", telefoon: "06 10349148", telefoonHref: "tel:+31610349148" },
-] as const;
-
+// Eén centraal nummer: dat staat in de balk bovenaan en bij de knoppen.
 export const site = {
   naam: "Brabantse Jongens Automotive",
   slogan: "De garage met de zachte G",
   pitch: "Gemoedelijk, gedreven en gespecialiseerd",
   belofte: "Vakmanschap waar we trots op zijn.",
-  telefoon: contactpersonen[0].telefoon,
-  telefoonHref: contactpersonen[0].telefoonHref,
+  telefoon: "0412 25 00 85",
+  telefoonHref: "tel:+31412250085",
+  whatsappHref: "https://wa.me/31412250085",
   email: "info@brabantsejongens.nl",
   kvk: "42174120",
   btw: "NL870036531B01",

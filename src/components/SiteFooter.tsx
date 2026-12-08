@@ -1,5 +1,6 @@
 import { Logo } from "@/components/Logo";
-import { contactpersonen, navItems, site } from "@/data/site";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { navItems, site } from "@/data/site";
 
 // Monochrome Google-"G" in de stijl van de andere pictogrammen.
 function GoogleIcon({ className }: { className?: string }) {
@@ -30,6 +31,15 @@ export function SiteFooter() {
               >
                 <GoogleIcon className="h-4 w-4" />
               </a>
+              <a
+                href={site.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                className="grid h-10 w-10 place-items-center rounded-md border border-ink-foreground/15 text-ink-foreground/70 transition-all duration-300 hover:border-primary hover:text-primary"
+              >
+                <WhatsAppIcon className="h-4 w-4" />
+              </a>
             </div>
           </div>
 
@@ -57,14 +67,11 @@ export function SiteFooter() {
                 <br />
                 {site.adres.postcode} {site.adres.plaats}
               </p>
-              {contactpersonen.map((persoon) => (
-                <p key={persoon.telefoonHref}>
-                  <span className="text-ink-foreground/45">{persoon.naam}</span>{" "}
-                  <a href={persoon.telefoonHref} className="transition-colors hover:text-primary">
-                    {persoon.telefoon}
-                  </a>
-                </p>
-              ))}
+              <p>
+                <a href={site.telefoonHref} className="transition-colors hover:text-primary">
+                  {site.telefoon}
+                </a>
+              </p>
               <p>
                 <a href={`mailto:${site.email}`} className="transition-colors hover:text-primary">
                   {site.email}

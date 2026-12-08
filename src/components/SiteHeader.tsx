@@ -3,6 +3,7 @@ import { Menu, Phone, X } from "lucide-react";
 
 import { Logo } from "@/components/Logo";
 import { TopBar } from "@/components/TopBar";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Button } from "@/components/ui/button";
 import { navItems, site } from "@/data/site";
 import { cn } from "@/lib/utils";
@@ -80,6 +81,18 @@ export function SiteHeader({ solid = false }: { solid?: boolean }) {
             )}
           >
             <Phone className="h-4 w-4" />
+          </a>
+          <a
+            href={site.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp ons"
+            className={cn(
+              "grid h-10 w-10 place-items-center rounded-md border transition-colors sm:hidden",
+              "border-ink-foreground/25 text-ink-foreground hover:border-primary hover:text-primary",
+            )}
+          >
+            <WhatsAppIcon className="h-4 w-4" />
           </a>
           <button
             type="button"
