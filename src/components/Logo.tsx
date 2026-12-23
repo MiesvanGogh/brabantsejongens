@@ -1,4 +1,4 @@
-import logo from "@/assets/brabantse-jongens-naammerk.svg.asset.json";
+import logo from "@/assets/brabantse-jongens-naammerk.svg";
 import { cn } from "@/lib/utils";
 
 export function Logo({ className }: { className?: string; tone?: "dark" | "light" }) {
