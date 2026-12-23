@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 export function Logo({ className }: { className?: string; tone?: "dark" | "light" }) {
   return (
     <img
-      src={logo.url}
+      src={logo}
       alt="Brabantse Jongens Automotive"
       width={1758}
       height={243}
