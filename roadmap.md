@@ -1,4 +1,7 @@
 # Aanpassingen
+- [x] EPS-naammerk vervangen op bestaande logoplekken bovenaan en onderaan.
+- [x] Oranje BJ-beeldmerk gebruiken voor tabbladicoon en favicon voor zoekresultaten.
+- [x] Nieuwe logo’s controleren op desktop en mobiel.
 - [x] Google Maps alleen na toestemming tonen, intrekken mogelijk maken en privacytekst aanpassen.
 - [x] Controleer dat Google Maps vóór toestemming niet wordt geladen.
 - [x] Bedrijfsnaam zonder De en met hoofdletters, formele aanspreekvorm overal.
